@@ -76,14 +76,7 @@ The project Demo:
 
 
 
-
-https://github.com/user-attachments/assets/b1934819-a788-4cd3-85ed-d3ffb67cef62
-
-
-
-
-
-
+https://github.com/user-attachments/assets/831382df-6c75-47b9-baef-59bbbb2a42e1
 
 
 
@@ -91,9 +84,7 @@ https://github.com/user-attachments/assets/b1934819-a788-4cd3-85ed-d3ffb67cef62
 
 The system:
 
-
-
-![Image](https://github.com/user-attachments/assets/3b480b76-75f1-45d1-8370-819111f51892)
+![physical-components](https://github.com/user-attachments/assets/c39404af-ef7f-4bf1-98b9-49954a1c819d)
 
 
 
